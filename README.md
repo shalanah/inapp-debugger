@@ -90,9 +90,9 @@ Last updated: December 27, 2026
 | YouTube                                                                                               | ✅                   | -               | Don't select Safari icon (SFSVC) | Don't select Safari icon (SFSVC) | -                           | -                               |
 | SFSafariViewController - Selecting "Safari" icon to open a link from an app like in Gmail or Twitter. | ❌ SFSVC             | 🧪 Experimental | ❌ 🗑️                            | ❌ 🗑️                            | ✅                          | ✅                              |
 | Threads                                                                                               | ❌                   | ✅              | ❌ 📂                            | ❌ 📂                            | ❌ use threads workaround   | ✅                              |
-| Twitter                                                                                               | ❌                   | ✅              | ❌ 📂                            | ❌ 📂                            | ❌                          | ❌                              |
+| Twitter                                                                                               | ❌                   | ✅              | ❌ 📂                            | ❌ 📂                            | ❌ use long press           | ❌                              |
 | Slack                                                                                                 | ❌ SFSVC             | 🧪 Experimental | ❌ 🗑️                            | ❌ 🗑️                            | ✅                          | ✅                              |
-| TikTok                                                                                                | ❌                   | ✅              | ❌ 📂                            | ❌ 📂                            | ❌                          | ❌                              |
+| TikTok                                                                                                | ❌                   | ✅              | ❌ 📂                            | ❌ 📂                            | ❌ use long press           | ❌                              |
 | WeChat                                                                                                | ❌                   | ✅              | ❌ 📝                            | ❌ 📝                            | ❌                          | ❌                              |
 | Telegram                                                                                              | ❌                   | ✅              | ❌ 📂                            | ✅                               | ✅                          | ✅                              |
 | Line                                                                                                  | ❌                   | ✅              | ❌ 🔇                            | ❌ 📂                            | ✅                          | ✅                              |
@@ -102,3 +102,18 @@ Last updated: December 27, 2026
 | SnapChat                                                                                              | ❌                   | ✅              | ❌ 🔇                            | ❌ 📂                            | ❌                          | 🟡 Only Chrome http (not https) |
 | LinkedIn                                                                                              | ❌                   | ✅              | ❌ 🔇                            | ❌ 📂                            | ✅                          | ✅                              |
 | Google Search App                                                                                     | ❌                   | ✅              | ❌ 🔇                            | ✅                               | ✅                          | ✅                              |
+
+#### Long press
+
+For apps that block every escape scheme. Press and hold a normal `https://` link, then tap "Open Link" or the preview. It opens in the default browser.
+
+- ✅ TikTok and Twitter on iOS (December 27, 2026)
+- ❌ WeChat on iOS
+- ❌ TikTok on Android
+- Other apps not tested yet
+
+This is iOS's own link menu, so an app can replace it or turn it off. To use it on your own page:
+
+- The link can't have `-webkit-touch-callout: none`. Set it back to `default` if your site turns it off.
+- Cancel the normal tap with `preventDefault()`, or the link loads inside the in-app browser.
+- "Open Link" is in the phone's language.
