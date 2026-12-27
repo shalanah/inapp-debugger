@@ -77,16 +77,17 @@ SFSVC (Safari View Controller) - similar to Tab View on Android except it doesn'
 
 - Safari scheme - `x-safari-https://example.com`
 - Browser scheme - In example Chrome: `googlechromes://example.com`
-- Instagram workaround - `instagram://extbrowser/?url=<encoded-url>`
+- Instagram workaround - `instagram://extbrowser/?url=<encoded-url>` (undocumented, opens the default browser)
+- Threads workaround - `barcelona://extbrowser/?url=<encoded-url>` (undocumented, opens the default browser)
 
-Last updated: March 7, 2026
+Last updated: December 27, 2026
 
 | App (iPhone)                                                                                          | Uses default browser | Detect In-app   | Blob Url download                | Static asset download            | Safari scheme               | Browser scheme                  |
 | ----------------------------------------------------------------------------------------------------- | -------------------- | --------------- | -------------------------------- | -------------------------------- | --------------------------- | ------------------------------- |
 | Gmail                                                                                                 | ✅                   | -               | Don't select Safari icon (SFSVC) | Don't select Safari icon (SFSVC) | -                           | -                               |
 | YouTube                                                                                               | ✅                   | -               | Don't select Safari icon (SFSVC) | Don't select Safari icon (SFSVC) | -                           | -                               |
 | SFSafariViewController - Selecting "Safari" icon to open a link from an app like in Gmail or Twitter. | ❌ SFSVC             | 🧪 Experimental | ❌ 🗑️                            | ❌ 🗑️                            | ✅                          | ✅                              |
-| Threads                                                                                               | ❌                   | ✅              | ❌ 📂                            | ❌ 📂                            | ✅ only via window.open     | ✅                              |
+| Threads                                                                                               | ❌                   | ✅              | ❌ 📂                            | ❌ 📂                            | ❌ use threads workaround   | ✅                              |
 | Twitter                                                                                               | ❌                   | ✅              | ❌ 📂                            | ❌ 📂                            | ❌                          | ❌                              |
 | Slack                                                                                                 | ❌ SFSVC             | 🧪 Experimental | ❌ 🗑️                            | ❌ 🗑️                            | ✅                          | ✅                              |
 | TikTok                                                                                                | ❌                   | ✅              | ❌ 📂                            | ❌ 📂                            | ❌                          | ❌                              |
