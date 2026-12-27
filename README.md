@@ -80,6 +80,7 @@ SFSVC (Safari View Controller) - similar to Tab View on Android except it doesn'
 - Instagram workaround - `instagram://extbrowser/?url=<encoded-url>` (undocumented, opens the default browser)
 - Threads workaround - `barcelona://extbrowser/?url=<encoded-url>` (undocumented, opens the default browser)
 - Messenger workaround - `fb-messenger://extbrowser/?url=<encoded-url>` (undocumented, opens the default browser)
+- Facebook - use the Safari scheme, with `window.open` as a backup for older versions that block the href
 
 Last updated: December 27, 2026
 
@@ -95,7 +96,7 @@ Last updated: December 27, 2026
 | WeChat                                                                                                | ❌                   | ✅              | ❌ 📝                            | ❌ 📝                            | ❌                          | ❌                              |
 | Telegram                                                                                              | ❌                   | ✅              | ❌ 📂                            | ✅                               | ✅                          | ✅                              |
 | Line                                                                                                  | ❌                   | ✅              | ❌ 🔇                            | ❌ 📂                            | ✅                          | ✅                              |
-| Facebook                                                                                              | ❌                   | ✅              | ❌ 📂                            | ❌ 📂                            | ✅                          | ✅                              |
+| Facebook                                                                                              | ❌                   | ✅              | ❌ 📂                            | ❌ 📂                            | ✅ older: window.open       | ✅                              |
 | Instagram                                                                                             | ❌                   | ✅              | ❌ 📂                            | ❌ 📂                            | ❌ use instagram workaround | ✅                              |
 | Messenger                                                                                             | ❌                   | ✅              | ❌ 📂                            | ❌ 📂                            | ❌ use messenger workaround | ✅                              |
 | SnapChat                                                                                              | ❌                   | ✅              | ❌ 🔇                            | ❌ 📂                            | ❌                          | 🟡 Only Chrome http (not https) |
