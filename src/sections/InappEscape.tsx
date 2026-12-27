@@ -90,6 +90,13 @@ export const InappEscape = () => {
               },
               {
                 type: "link",
+                title: "Messenger",
+                href: `fb-messenger://extbrowser/?url=${encodeURIComponent(
+                  "https://example.com",
+                )}`,
+              },
+              {
+                type: "link",
                 title: "Safari search",
                 href: "x-web-search://?site:example.com",
               },
