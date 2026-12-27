@@ -97,7 +97,7 @@ Last updated: December 27, 2026
 | Facebook                                                                                              | ❌                   | ✅              | ❌ 📂                            | ❌ 📂                            | ✅ only via window.open     | ✅                              |
 | Instagram                                                                                             | ❌                   | ✅              | ❌ 📂                            | ❌ 📂                            | ❌ use instagram workaround | ✅                              |
 | Messenger                                                                                             | ❌                   | ✅              | ❌ 📂                            | ❌ 📂                            | ✅                          | ✅                              |
-| SnapChat                                                                                              | ❌                   | ✅              | ❌ 🔇                            | ❌ 📂                            | ❌                          | 🟡 Only Chrome http (not https) |
+| SnapChat                                                                                              | ❌                   | ✅              | ❌ 🔇                            | ❌ 📂                            | ❌ use long press           | 🟡 Only Chrome http (not https) |
 | LinkedIn                                                                                              | ❌                   | ✅              | ❌ 🔇                            | ❌ 📂                            | ✅                          | ✅                              |
 | Google Search App                                                                                     | ❌                   | ✅              | ❌ 🔇                            | ✅                               | ✅                          | ✅                              |
 
@@ -105,7 +105,7 @@ Last updated: December 27, 2026
 
 For apps that block every escape scheme. Press and hold a normal `https://` link, then tap "Open Link" or the preview. It opens in the default browser.
 
-- ✅ TikTok and Twitter on iOS (December 27, 2026)
+- ✅ TikTok, Twitter and SnapChat on iOS (December 27, 2026)
 - ❌ WeChat on iOS
 - ❌ TikTok on Android
 - Other apps not tested yet
